@@ -1,0 +1,18 @@
+4 layer architecture
+
+UI
+=> component
+=> pages
+
+
+Hook
+=> hooks
+
+
+State
+=> auth.context.jsx
+=> ai.context.jsx
+
+API
+=> service
+    => auth.api.js
